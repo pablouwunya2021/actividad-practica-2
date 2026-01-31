@@ -27,4 +27,4 @@ Este proyecto implementa un analizador léxico simple para código Java sin util
 - El scanner trabaja carácter por carácter
 - No se utilizan expresiones regulares
 - No se utilizan autómatas
-- El código es educativo y simplificado
+
